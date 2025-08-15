@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: aqua;
+    color: blue;
+    margin: 0%;
+    padding: 0;
+}
+
+h1,h2,h3 {
+    font-family: 'segoe UI', sans-serif;
+    color: azure;
+}
+
+#imagen-perfil{
+    max-width: 200px;
+    border: 4px;
+}
+
+
